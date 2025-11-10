@@ -140,7 +140,7 @@ df[df["Amount_IDR"] > upper_bound]
 | **T44** | **1,000,000** | 3× higher than upper bound (~301K IDR) |
 
 ➡ **Interpretation:**  
-For a small-value consumer platform, this is likely an outlier, bulk transaction, or data entry error.
+For a small-value consumer platform (based on this historical data), this is likely an outlier, bulk transaction, or data entry error.
 
 ---
 
